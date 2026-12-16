@@ -38,9 +38,11 @@ const branches: Branch[] = [
     landmark: "Beside Swift FX",
     city: "Accra",
     region: "Greater Accra",
-    // The branch's own Google listing isn't public in Maps yet; this query pins Rosewood Street.
+    // The branch's own Google listing isn't public in Maps yet; mapQuery is only the fallback.
     mapQuery: "Rosewood St, Accra, Ghana",
-    coordinates: null,
+    // The shop took over the Swift FX premises. Pin from Swift FX's Apple Maps place,
+    // supplied by the site owner on 16 December 2026.
+    coordinates: { lat: 5.577768, lng: -0.140619 },
     mapEmbedUrl: null,
     mapsUrl: null,
   },

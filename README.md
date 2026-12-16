@@ -82,7 +82,7 @@ The client's original file is `public/brand/logo-original.png`. Its "TECH" and t
 - [ ] Real product list with prices and photos, and which products carry which deal tag. The current catalog is **sample inventory** with representative Unsplash photos and example deal tags.
 - [ ] Repair turnaround times (screens, batteries, SSD / HDD, RAM, board repair, diagnostics)
 - [x] Opening hours (open 24/7)
-- [ ] Exact Google Maps pin or listing link for each branch (`mapsUrl` / `coordinates` in `data/business.ts`). The maps currently point to Tip Toe Lane (Circle) and Rosewood Street (Tse Addo).
+- [ ] Exact Google Maps pin or listing link for each branch (`mapsUrl` / `coordinates` in `data/business.ts`). Tse Addo is pinned at the former Swift FX premises (5.577768, -0.140619); Circle still points to Tip Toe Lane.
 - [ ] Genuine customer reviews, shared with permission. Mark each one verified only after matching it to a WhatsApp order, shop receipt or Google review; the "Leave a review" button asks customers for exactly that information
 - [ ] Installment plan terms: guidelines, eligibility, required documents, payment conditions (which devices qualify is done: all phones, MacBooks, iPads)
 - [ ] Referral / Tap & Earn payout terms, such as how and when commission is paid
